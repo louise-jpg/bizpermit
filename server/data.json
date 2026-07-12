@@ -1,0 +1,832 @@
+{
+  "users": [
+    {
+      "id": "user-owner-1774415080359-un1fe7",
+      "name": "Maria Santos",
+      "email": "owner@gmail.com",
+      "password": "Owner@123",
+      "role": "owner",
+      "businessName": "Santos General Merchandise",
+      "officeName": "Business Owner Portal",
+      "recoveryAnswer": "santos",
+      "authProvider": "password",
+      "googleSubject": null,
+      "avatarUrl": "",
+      "createdAt": "2026-03-01T08:00:00.000Z",
+      "updatedAt": "2026-03-01T08:00:00.000Z",
+      "passwordUpdatedAt": "2026-03-01T08:00:00.000Z",
+      "createdBy": "Seed Data",
+      "status": "active",
+      "pendingVerificationCode": null,
+      "pendingVerificationExpiresAt": null,
+      "pendingVerificationPurpose": null
+    },
+    {
+      "id": "user-staff-1774415080359-e8bcks",
+      "name": "Engr. Carla Reyes",
+      "email": "staff@gmail.com",
+      "password": "Staff@123",
+      "role": "staff",
+      "businessName": "",
+      "officeName": "Business Permit and Licensing Office",
+      "recoveryAnswer": "reyes",
+      "authProvider": "password",
+      "googleSubject": null,
+      "avatarUrl": "",
+      "createdAt": "2026-03-01T08:00:00.000Z",
+      "updatedAt": "2026-03-01T08:00:00.000Z",
+      "passwordUpdatedAt": "2026-03-01T08:00:00.000Z",
+      "createdBy": "Seed Data",
+      "status": "active",
+      "pendingVerificationCode": null,
+      "pendingVerificationExpiresAt": null,
+      "pendingVerificationPurpose": null
+    },
+    {
+      "id": "user-admin-1774415080359-yrptbu",
+      "name": "System Administrator",
+      "email": "admin@gmail.com",
+      "password": "Admin@123",
+      "role": "admin",
+      "businessName": "",
+      "officeName": "Municipal ICT Administration",
+      "recoveryAnswer": "administrator",
+      "authProvider": "password",
+      "googleSubject": null,
+      "avatarUrl": "",
+      "createdAt": "2026-03-01T08:00:00.000Z",
+      "updatedAt": "2026-03-01T08:00:00.000Z",
+      "passwordUpdatedAt": "2026-03-01T08:00:00.000Z",
+      "createdBy": "Seed Data",
+      "status": "active",
+      "pendingVerificationCode": null,
+      "pendingVerificationExpiresAt": null,
+      "pendingVerificationPurpose": null
+    },
+    {
+      "id": "user-owner-1774435551925-pqwh0d",
+      "name": "CASPER KLEIN C. VALDEZ",
+      "email": "valdezcasper1@gmail.com",
+      "password": "Casper@123",
+      "role": "owner",
+      "businessName": "7 ebelin",
+      "officeName": "Business Owner Portal",
+      "recoveryAnswer": "ck",
+      "authProvider": "password",
+      "googleSubject": null,
+      "avatarUrl": "",
+      "createdAt": "2026-03-25T10:45:51.925Z",
+      "updatedAt": "2026-03-25T10:45:51.925Z",
+      "passwordUpdatedAt": "2026-03-25T10:45:51.925Z",
+      "createdBy": "Self-service registration",
+      "status": "active",
+      "pendingVerificationCode": null,
+      "pendingVerificationExpiresAt": null,
+      "pendingVerificationPurpose": null
+    },
+    {
+      "id": "user-owner-1776523700548-4qq8t8",
+      "name": "Patrick Angelo Munar",
+      "email": "kaiserqylz@gmail.com",
+      "password": "Ritch12345.",
+      "role": "owner",
+      "businessName": "Baka ni Ritch",
+      "officeName": "Business Owner Portal",
+      "recoveryAnswer": "ritch",
+      "authProvider": "password",
+      "googleSubject": null,
+      "avatarUrl": "",
+      "createdAt": "2026-04-18T14:48:20.548Z",
+      "updatedAt": "2026-04-18T14:48:20.548Z",
+      "passwordUpdatedAt": "2026-04-18T14:48:20.548Z",
+      "createdBy": "Self-service registration",
+      "status": "active",
+      "pendingVerificationCode": null,
+      "pendingVerificationExpiresAt": null,
+      "pendingVerificationPurpose": null
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-1774415307013-7p70mb",
+      "queueNumber": "SJLU-2026-1004",
+      "ownerId": "user-owner-1774415080359-un1fe7",
+      "ownerEmail": "owner@gmail.com",
+      "ownerName": "Maria Santos",
+      "applicantName": "Maria L. Santos",
+      "businessName": "Santos General Merchandise",
+      "tradeName": "Santos Mart",
+      "applicationTypes": [
+        "Transfer"
+      ],
+      "transferTypes": [
+        "Location"
+      ],
+      "amendments": [],
+      "modeOfPayment": "Bi-Annually",
+      "status": "Pending",
+      "statusRemarks": "Awaiting staff review for this transfer request.",
+      "assignedStaffName": "",
+      "scheduleDate": "2026-03-22",
+      "timeSlot": "1:00 PM – 2:00 PM",
+      "dateOfApplication": "2026-03-18",
+      "emailNotified": false,
+      "lastNotificationType": null,
+      "documentsComplete": false,
+      "hasExpiryReminder": false,
+      "released": false,
+      "businessActivities": [
+        {
+          "code": "4711",
+          "lineOfBusiness": "Retail sale in non-specialized stores",
+          "noOfUnits": "1",
+          "capitalization": "0",
+          "grossSales": "1020000",
+          "essential": true
+        }
+      ],
+      "formData": {
+        "applicationTypes": [
+          "Transfer"
+        ],
+        "transferTypes": [
+          "Location"
+        ],
+        "amendments": [],
+        "modeOfPayment": "Bi-Annually",
+        "dateOfApplication": "2026-03-18",
+        "dtiSecCdaNo": "DTI-2021-01832",
+        "kindOfOrganization": "Single Proprietorship",
+        "lin": "LIN-2026-1108",
+        "taxIncentive": "No",
+        "taxpayerLastName": "Santos",
+        "taxpayerFirstName": "Maria",
+        "taxpayerMiddleName": "L.",
+        "businessName": "Santos General Merchandise",
+        "tradeName": "Santos Mart",
+        "businessStreet": "National Highway",
+        "businessBarangay": "Ili Sur",
+        "businessCity": "San Juan",
+        "businessProvince": "La Union",
+        "businessCpNo": "09171234567",
+        "businessEmail": "santosmart@gmail.com",
+        "propertyIndexNo": "PIN-9980",
+        "businessArea": "72",
+        "ownerStreet": "National Highway",
+        "ownerBarangay": "Ili Norte",
+        "ownerCity": "San Juan",
+        "ownerProvince": "La Union",
+        "ownerTelNo": "072-682-1001",
+        "ownerEmail": "owner@gmail.com",
+        "totalEmployees": "9",
+        "employeesInLGU": "7",
+        "emergencyContactName": "Paolo Santos",
+        "emergencyContactInfo": "09181234567",
+        "applicantSignature": "Maria Santos",
+        "positionTitle": "Owner",
+        "oathAccepted": true
+      },
+      "createdAt": "2026-03-18T06:50:00.000Z",
+      "updatedAt": "2026-03-18T06:50:00.000Z",
+      "lastUpdatedBy": "Maria Santos",
+      "timeline": [
+        {
+          "id": "tl-1774415307013-sn9f9e",
+          "status": "Pending",
+          "note": "Application submitted online.",
+          "actorName": "Maria Santos",
+          "timestamp": "2026-03-18T06:50:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "app-1774415307013-cbzv8w",
+      "queueNumber": "SJLU-2026-1002",
+      "ownerId": "user-owner-1774415080359-un1fe7",
+      "ownerEmail": "owner@gmail.com",
+      "ownerName": "Maria Santos",
+      "applicantName": "Maria L. Santos",
+      "businessName": "Santos General Merchandise",
+      "tradeName": "Santos Mart",
+      "applicationTypes": [
+        "Additional"
+      ],
+      "transferTypes": [],
+      "amendments": [],
+      "modeOfPayment": "Quarterly",
+      "status": "For Revision",
+      "statusRemarks": "Please upload the latest sanitary permit and zoning clearance.",
+      "assignedStaffName": "Engr. Carla Reyes",
+      "scheduleDate": "2026-03-25",
+      "timeSlot": "1:00 PM – 2:00 PM",
+      "dateOfApplication": "2026-03-13",
+      "emailNotified": false,
+      "lastNotificationType": null,
+      "documentsComplete": false,
+      "hasExpiryReminder": false,
+      "released": false,
+      "businessActivities": [
+        {
+          "code": "5610",
+          "lineOfBusiness": "Food stall / snack counter",
+          "noOfUnits": "1",
+          "capitalization": "180000",
+          "grossSales": "0",
+          "essential": false
+        }
+      ],
+      "formData": {
+        "applicationTypes": [
+          "Additional"
+        ],
+        "transferTypes": [],
+        "amendments": [],
+        "modeOfPayment": "Quarterly",
+        "dateOfApplication": "2026-03-13",
+        "dtiSecCdaNo": "DTI-2021-01832",
+        "kindOfOrganization": "Single Proprietorship",
+        "lin": "LIN-2026-1103",
+        "taxIncentive": "No",
+        "taxpayerLastName": "Santos",
+        "taxpayerFirstName": "Maria",
+        "taxpayerMiddleName": "L.",
+        "businessName": "Santos General Merchandise",
+        "tradeName": "Santos Mart",
+        "businessStreet": "National Highway",
+        "businessBarangay": "Ili Norte",
+        "businessCity": "San Juan",
+        "businessProvince": "La Union",
+        "businessCpNo": "09171234567",
+        "businessEmail": "santosmart@gmail.com",
+        "propertyIndexNo": "PIN-7781",
+        "businessArea": "65",
+        "ownerStreet": "National Highway",
+        "ownerBarangay": "Ili Norte",
+        "ownerCity": "San Juan",
+        "ownerProvince": "La Union",
+        "ownerTelNo": "072-682-1001",
+        "ownerEmail": "owner@gmail.com",
+        "totalEmployees": "10",
+        "employeesInLGU": "7",
+        "emergencyContactName": "Paolo Santos",
+        "emergencyContactInfo": "09181234567",
+        "applicantSignature": "Maria Santos",
+        "positionTitle": "Owner",
+        "oathAccepted": true
+      },
+      "createdAt": "2026-03-13T09:20:00.000Z",
+      "updatedAt": "2026-03-14T13:45:00.000Z",
+      "lastUpdatedBy": "Engr. Carla Reyes",
+      "timeline": [
+        {
+          "id": "tl-1774415307013-dzbln9",
+          "status": "For Revision",
+          "note": "Please upload the latest sanitary permit and zoning clearance.",
+          "actorName": "Engr. Carla Reyes",
+          "timestamp": "2026-03-14T13:45:00.000Z"
+        },
+        {
+          "id": "tl-1774415307013-l2815i",
+          "status": "Pending",
+          "note": "Application submitted online.",
+          "actorName": "Maria Santos",
+          "timestamp": "2026-03-13T09:20:00.000Z"
+        }
+      ],
+      "expiryDate": null,
+      "approvedAt": null
+    },
+    {
+      "id": "app-1774415307013-x78kl7",
+      "queueNumber": "SJLU-2026-1001",
+      "ownerId": "user-owner-1774415080359-un1fe7",
+      "ownerEmail": "owner@gmail.com",
+      "ownerName": "Maria Santos",
+      "applicantName": "Maria L. Santos",
+      "businessName": "Santos General Merchandise",
+      "tradeName": "Santos Mart",
+      "applicationTypes": [
+        "Renewal"
+      ],
+      "transferTypes": [],
+      "amendments": [],
+      "modeOfPayment": "Annually",
+      "status": "Under Review",
+      "statusRemarks": "Initial documents are complete. Awaiting final compliance assessment.",
+      "assignedStaffName": "Engr. Carla Reyes",
+      "scheduleDate": "2026-03-24",
+      "timeSlot": "9:00 AM – 10:00 AM",
+      "dateOfApplication": "2026-03-09",
+      "emailNotified": false,
+      "lastNotificationType": null,
+      "documentsComplete": true,
+      "hasExpiryReminder": false,
+      "released": false,
+      "businessActivities": [
+        {
+          "code": "4711",
+          "lineOfBusiness": "Retail sale in non-specialized stores",
+          "noOfUnits": "1",
+          "capitalization": "250000",
+          "grossSales": "980000",
+          "essential": true
+        }
+      ],
+      "formData": {
+        "applicationTypes": [
+          "Renewal"
+        ],
+        "transferTypes": [],
+        "amendments": [],
+        "modeOfPayment": "Annually",
+        "dateOfApplication": "2026-03-09",
+        "dtiSecCdaNo": "DTI-2021-01832",
+        "kindOfOrganization": "Single Proprietorship",
+        "lin": "LIN-2026-1102",
+        "taxIncentive": "No",
+        "taxpayerLastName": "Santos",
+        "taxpayerFirstName": "Maria",
+        "taxpayerMiddleName": "L.",
+        "businessName": "Santos General Merchandise",
+        "tradeName": "Santos Mart",
+        "businessStreet": "National Highway",
+        "businessBarangay": "Ili Norte",
+        "businessCity": "San Juan",
+        "businessProvince": "La Union",
+        "businessCpNo": "09171234567",
+        "businessEmail": "santosmart@gmail.com",
+        "propertyIndexNo": "PIN-7781",
+        "businessArea": "65",
+        "ownerStreet": "National Highway",
+        "ownerBarangay": "Ili Norte",
+        "ownerCity": "San Juan",
+        "ownerProvince": "La Union",
+        "ownerTelNo": "072-682-1001",
+        "ownerEmail": "owner@gmail.com",
+        "totalEmployees": "8",
+        "employeesInLGU": "6",
+        "emergencyContactName": "Paolo Santos",
+        "emergencyContactInfo": "09181234567",
+        "applicantSignature": "Maria Santos",
+        "positionTitle": "Owner",
+        "oathAccepted": true
+      },
+      "createdAt": "2026-03-09T08:30:00.000Z",
+      "updatedAt": "2026-03-10T10:15:00.000Z",
+      "lastUpdatedBy": "Engr. Carla Reyes",
+      "timeline": [
+        {
+          "id": "tl-1774415307013-x9c1oh",
+          "status": "Under Review",
+          "note": "Initial documents are complete. Awaiting final compliance assessment.",
+          "actorName": "Engr. Carla Reyes",
+          "timestamp": "2026-03-10T10:15:00.000Z"
+        },
+        {
+          "id": "tl-1774415307013-ieu3ju",
+          "status": "Pending",
+          "note": "Application submitted online.",
+          "actorName": "Maria Santos",
+          "timestamp": "2026-03-09T08:30:00.000Z"
+        }
+      ],
+      "expiryDate": null,
+      "approvedAt": null
+    },
+    {
+      "id": "app-1774415307013-itygh9",
+      "queueNumber": "SJLU-2026-1003",
+      "ownerId": "user-owner-1774415080359-un1fe7",
+      "ownerEmail": "owner@gmail.com",
+      "ownerName": "Maria Santos",
+      "applicantName": "Maria L. Santos",
+      "businessName": "Santos Home Essentials",
+      "tradeName": "Home Essentials",
+      "applicationTypes": [
+        "New"
+      ],
+      "transferTypes": [],
+      "amendments": [],
+      "modeOfPayment": "Annually",
+      "status": "Approved",
+      "statusRemarks": "Business permit approved. Please proceed to release and claiming.",
+      "assignedStaffName": "Engr. Carla Reyes",
+      "scheduleDate": "2026-03-22",
+      "timeSlot": "10:00 AM – 11:00 AM",
+      "dateOfApplication": "2026-03-04",
+      "emailNotified": false,
+      "lastNotificationType": "renewal-reminder",
+      "documentsComplete": true,
+      "hasExpiryReminder": true,
+      "released": false,
+      "businessActivities": [
+        {
+          "code": "4759",
+          "lineOfBusiness": "Retail sale of household goods",
+          "noOfUnits": "1",
+          "capitalization": "320000",
+          "grossSales": "0",
+          "essential": true
+        }
+      ],
+      "formData": {
+        "applicationTypes": [
+          "New"
+        ],
+        "transferTypes": [],
+        "amendments": [],
+        "modeOfPayment": "Annually",
+        "dateOfApplication": "2026-03-04",
+        "dtiSecCdaNo": "DTI-2026-04590",
+        "kindOfOrganization": "Single Proprietorship",
+        "lin": "LIN-2026-1098",
+        "taxIncentive": "No",
+        "taxpayerLastName": "Santos",
+        "taxpayerFirstName": "Maria",
+        "taxpayerMiddleName": "L.",
+        "businessName": "Santos Home Essentials",
+        "tradeName": "Home Essentials",
+        "businessStreet": "Urbiztondo Road",
+        "businessBarangay": "Urbiztondo",
+        "businessCity": "San Juan",
+        "businessProvince": "La Union",
+        "businessCpNo": "09171234567",
+        "businessEmail": "homeessentials@gmail.com",
+        "propertyIndexNo": "PIN-8821",
+        "businessArea": "48",
+        "ownerStreet": "National Highway",
+        "ownerBarangay": "Ili Norte",
+        "ownerCity": "San Juan",
+        "ownerProvince": "La Union",
+        "ownerTelNo": "072-682-1001",
+        "ownerEmail": "owner@gmail.com",
+        "totalEmployees": "4",
+        "employeesInLGU": "4",
+        "emergencyContactName": "Paolo Santos",
+        "emergencyContactInfo": "09181234567",
+        "applicantSignature": "Maria Santos",
+        "positionTitle": "Owner",
+        "oathAccepted": true
+      },
+      "createdAt": "2026-03-04T07:45:00.000Z",
+      "updatedAt": "2026-03-25T08:59:21.577Z",
+      "lastUpdatedBy": "Engr. Carla Reyes",
+      "timeline": [
+        {
+          "id": "tl-1774429161577-au01aa",
+          "status": "Approved",
+          "note": "Business permit approved. Please proceed to release and claiming.",
+          "actorName": "Engr. Carla Reyes",
+          "timestamp": "2026-03-25T08:59:21.577Z"
+        },
+        {
+          "id": "tl-1774415307013-tqza89",
+          "status": "Approved",
+          "note": "Business permit approved. Please proceed to release and claiming.",
+          "actorName": "Engr. Carla Reyes",
+          "timestamp": "2026-03-06T15:10:00.000Z"
+        },
+        {
+          "id": "tl-1774415307013-sk6xx6",
+          "status": "Under Review",
+          "note": "Site inspection completed. Routing for final approval.",
+          "actorName": "Engr. Carla Reyes",
+          "timestamp": "2026-03-05T11:30:00.000Z"
+        },
+        {
+          "id": "tl-1774415307013-n6skw6",
+          "status": "Pending",
+          "note": "Application submitted online.",
+          "actorName": "Maria Santos",
+          "timestamp": "2026-03-04T07:45:00.000Z"
+        }
+      ],
+      "expiryDate": "2026-01-01",
+      "approvedAt": "2026-03-06T15:10:00.000Z"
+    }
+  ],
+  "content": {
+    "requirements": {
+      "citizensCharter": [
+        "The applicant prepares the required documents based on the selected application type.",
+        "The applicant completes the online business permit form and uploads PDF copies of the requirements.",
+        "The staff reviews the submission, validates the uploaded documents, and checks the business details.",
+        "The staff updates the record to under review, for revision, approved, or rejected based on compliance.",
+        "The applicant monitors the portal for remarks, schedule, and release instructions."
+      ],
+      "newBusiness": [
+        "Application Form for Business Permit",
+        "Brgy. Clearance",
+        "Brgy. Business Clearance",
+        "DTI/SEC/CDA",
+        "Latest Real Property Tax Receipt",
+        "Contract of Lease (if rented)",
+        "Zoning Clearance",
+        "Tax Declaration",
+        "Residence Certificate/Cedula",
+        "Occupancy Permit (if new building)",
+        "List of Employees",
+        "Working Permit",
+        "Sanitary Permit",
+        "Health Certificate"
+      ],
+      "renewal": [
+        "Application Form for Business Permit",
+        "Brgy. Clearance",
+        "Brgy. Business Clearance",
+        "Latest Real Property Tax Receipt",
+        "Residence Certificate/Cedula",
+        "Certificate of Gross Sales",
+        "Zoning Clearance",
+        "Health Certificate",
+        "Sanitary Permit",
+        "Previous Business Permit"
+      ],
+      "transfer": [
+        "Existing Business Permit",
+        "Transfer request letter or amended registration",
+        "Updated Barangay Business Clearance",
+        "Updated Zoning Clearance",
+        "Updated lease contract or proof of occupancy if location changes"
+      ],
+      "additional": [
+        "Existing Business Permit",
+        "Description of the additional line of business or activity",
+        "Supporting clearance or permit for the added activity if applicable",
+        "Updated employee list if applicable"
+      ],
+      "verification": [
+        "Barangay Clearance",
+        "Barangay Business Clearance",
+        "DTI/SEC/CDA",
+        "Zoning Clearance",
+        "Sanitary Permit",
+        "Health Certificate",
+        "Occupancy Permit (if new building)",
+        "Real Property Tax Receipt",
+        "Contract of Lease (if rented)",
+        "Residence Certificate",
+        "List of Employees",
+        "Fire Code Certificate"
+      ]
+    },
+    "fees": {
+      "fixedRate": [
+        {
+          "id": "fixed-fee-1774415307013-uoc6h1",
+          "name": "Cell Site",
+          "amount": 2000
+        },
+        {
+          "id": "fixed-fee-1774415307013-gxtma0",
+          "name": "Billard/Pool Table",
+          "amount": 225
+        },
+        {
+          "id": "fixed-fee-1774415307013-8djcaa",
+          "name": "Computer Unit",
+          "amount": 220
+        },
+        {
+          "id": "fixed-fee-1774415307013-69mdon",
+          "name": "Videoke Machine",
+          "amount": 550
+        },
+        {
+          "id": "fixed-fee-1774415307013-qxelje",
+          "name": "Vending Machine",
+          "amount": 330
+        },
+        {
+          "id": "fixed-fee-1774415307013-gjqpsj",
+          "name": "Videoke Bar",
+          "amount": 3850
+        },
+        {
+          "id": "fixed-fee-1774415307013-jfx8jq",
+          "name": "Surfboards",
+          "amount": 330
+        },
+        {
+          "id": "fixed-fee-1774415307013-k6j9hg",
+          "name": "SPA",
+          "amount": 3850
+        },
+        {
+          "id": "fixed-fee-1774415307013-4cae2m",
+          "name": "Storage",
+          "amount": 6600
+        },
+        {
+          "id": "fixed-fee-1774415307013-79z2gn",
+          "name": "Xerox Copier",
+          "amount": 330
+        },
+        {
+          "id": "fixed-fee-1774415307013-b2z3vd",
+          "name": "Day & Night Club",
+          "amount": 7700
+        },
+        {
+          "id": "fixed-fee-1774415307013-pz77yp",
+          "name": "Ricemill",
+          "amount": 1650
+        },
+        {
+          "id": "fixed-fee-1774415307013-1nknvn",
+          "name": "Swimming Pool",
+          "amount": 550
+        }
+      ],
+      "regulatory": [
+        {
+          "id": "reg-fee-1774415307013-31c9yg",
+          "name": "Mayor's Permit",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-pmzca2",
+          "name": "Working Permit (Owner)",
+          "amount": 250
+        },
+        {
+          "id": "reg-fee-1774415307013-379z1m",
+          "name": "Working Permit ID",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-04s3wv",
+          "name": "Sanitary Permit",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-ao4lri",
+          "name": "Environmental Fee",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-nzj6fc",
+          "name": "Zoning Clearance",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-vsfz2g",
+          "name": "Barangay Business Clearance",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-siv9i5",
+          "name": "Documentary Stamp Tax",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-1amkdr",
+          "name": "Business Plate",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-zfavl7",
+          "name": "Sticker",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-dian5a",
+          "name": "Penalty",
+          "amount": null
+        },
+        {
+          "id": "reg-fee-1774415307013-hxxdcj",
+          "name": "Interest",
+          "amount": null
+        }
+      ],
+      "assessmentRules": [
+        "The system estimates the business tax using the declared capitalization for new, transfer, and additional applications.",
+        "The system estimates the business tax using the declared gross sales or receipts for renewal applications.",
+        "The system adds a guide amount based on the declared business area and employee count.",
+        "The final municipal assessment still depends on staff validation and the official fee schedule used by the municipality."
+      ]
+    }
+  },
+  "settings": {
+    "staffActionReminder": "Prioritize approved permits without an expiry date, then follow up expired and expiring permits so owner renewal reminders stay accurate.",
+    "publicAnnouncement": "BizPermit online filing is available Monday to Friday, 8:00 AM to 5:00 PM. Keep your contact details updated for schedule and renewal notices."
+  },
+  "notificationLog": [
+    {
+      "id": "notification-1783828794374-174mnb",
+      "type": "renewal-reminder",
+      "channel": "email",
+      "recipient": "owner@gmail.com",
+      "subject": "BizPermit Renewal Reminder - SJLU-2026-1003",
+      "status": "skipped",
+      "message": "Email automation is not configured yet. Add Gmail OAuth or SMTP settings to enable real sending.",
+      "provider": "not-configured",
+      "applicationId": "app-1774415307013-itygh9",
+      "queueNumber": "SJLU-2026-1003",
+      "businessName": "Santos Home Essentials",
+      "metadata": {
+        "audience": "owner",
+        "expiryDate": "2026-01-01",
+        "daysLeft": -192
+      },
+      "createdAt": "2026-07-12T03:59:54.374Z"
+    },
+    {
+      "id": "notification-1782039116145-3w7xy2",
+      "type": "renewal-reminder",
+      "channel": "email",
+      "recipient": "owner@gmail.com",
+      "subject": "BizPermit Renewal Reminder - SJLU-2026-1003",
+      "status": "skipped",
+      "message": "Email automation is not configured yet. Add Gmail OAuth or SMTP settings to enable real sending.",
+      "provider": "not-configured",
+      "applicationId": "app-1774415307013-itygh9",
+      "queueNumber": "SJLU-2026-1003",
+      "businessName": "Santos Home Essentials",
+      "metadata": {
+        "audience": "owner",
+        "expiryDate": "2026-01-01",
+        "daysLeft": -171
+      },
+      "createdAt": "2026-06-21T10:51:56.145Z"
+    },
+    {
+      "id": "notification-1776523605357-0bp9hu",
+      "type": "signup-verification-code",
+      "channel": "email",
+      "recipient": "kaiserqylz@gmail.com",
+      "subject": "BizPermit Verification Code",
+      "status": "sent",
+      "message": "Verification code processed.",
+      "provider": "smtp",
+      "applicationId": null,
+      "queueNumber": "",
+      "businessName": "",
+      "metadata": {
+        "purpose": "signup",
+        "codePreview": "93****",
+        "messageId": "<20f370a6-081b-ea4e-15d7-ec84e5c0287c@gmail.com>"
+      },
+      "createdAt": "2026-04-18T14:46:45.357Z"
+    },
+    {
+      "id": "notification-1776523337628-vfikth",
+      "type": "renewal-reminder",
+      "channel": "email",
+      "recipient": "owner@gmail.com",
+      "subject": "BizPermit Renewal Reminder - SJLU-2026-1003",
+      "status": "sent",
+      "message": "Notification processed.",
+      "provider": "smtp",
+      "applicationId": "app-1774415307013-itygh9",
+      "queueNumber": "SJLU-2026-1003",
+      "businessName": "Santos Home Essentials",
+      "metadata": {
+        "audience": "owner",
+        "expiryDate": "2026-01-01",
+        "daysLeft": -107
+      },
+      "createdAt": "2026-04-18T14:42:17.628Z"
+    },
+    {
+      "id": "notification-1775039601984-pc5f4d",
+      "type": "renewal-reminder",
+      "channel": "email",
+      "recipient": "owner@gmail.com",
+      "subject": "BizPermit Renewal Reminder - SJLU-2026-1003",
+      "status": "failed",
+      "message": "getaddrinfo EAI_AGAIN smtp.gmail.com",
+      "provider": "smtp",
+      "applicationId": "app-1774415307013-itygh9",
+      "queueNumber": "SJLU-2026-1003",
+      "businessName": "Santos Home Essentials",
+      "metadata": {
+        "audience": "owner",
+        "expiryDate": "2026-01-01",
+        "daysLeft": -90
+      },
+      "createdAt": "2026-04-01T10:33:21.984Z"
+    },
+    {
+      "id": "notification-1774430368980-zshlnx",
+      "type": "renewal-reminder",
+      "channel": "email",
+      "recipient": "owner@gmail.com",
+      "subject": "BizPermit Renewal Reminder - SJLU-2026-1003",
+      "status": "skipped",
+      "message": "Email automation is not configured yet. Add Gmail OAuth or SMTP settings to enable real sending.",
+      "provider": "not-configured",
+      "applicationId": "app-1774415307013-itygh9",
+      "queueNumber": "SJLU-2026-1003",
+      "businessName": "Santos Home Essentials",
+      "metadata": {
+        "audience": "owner",
+        "expiryDate": "2026-01-01",
+        "daysLeft": -83
+      },
+      "createdAt": "2026-03-25T09:19:28.980Z"
+    }
+  ],
+  "pendingRegistrations": []
+}
